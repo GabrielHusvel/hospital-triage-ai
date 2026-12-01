@@ -1,0 +1,21 @@
+# Ambientes virtuais e cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Datasets pesados (Laitinen-Fredriksson Foundation)
+data/*.csv
+!data/.gitkeep
+
+# Artefatos binários de modelo (gerados automaticamente no treino)
+models/*.joblib
+!models/.gitkeep
+
+# Arquivos de sistema e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
